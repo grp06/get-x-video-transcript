@@ -1,0 +1,4 @@
+interface:
+  display_name: "Get X Video Transcript"
+  short_description: "Download a public X video and return an OpenAI transcript."
+  default_prompt: "Transcribe this X video URL into text."

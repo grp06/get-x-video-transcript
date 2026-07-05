@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local secrets and shell exports
+.env
+.env.*
+!.env.example
+
+# Generated media/transcript artifacts
+outputs/
+work/
+tmp/
+*.mp4
+*.mp3
+*.m4a
+*.wav
+*.webm
+*.mov
+*.srt
+*.vtt
+
+# Editor state
+.idea/
+.vscode/
